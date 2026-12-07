@@ -1,5 +1,3 @@
-import { ERROR_MESSAGES } from "./assets/error-messages";
-
 export type Post = {
   id: number;
   title: string;
